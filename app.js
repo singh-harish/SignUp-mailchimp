@@ -39,7 +39,7 @@ app.post("/", function(req, res) {
   const url = "https://us20.api.mailchimp.com/3.0/lists/dd7d37056c";
   const options = {
     method: "POST",
-    auth: "capla:c74582e4651c6f66adf82483760d9d9-us20"
+    auth: "capla:8c74582e4651c6f66adf82483760d9d9-us20"
   }
   const request= https.request(url, options, function(response){
 
